@@ -23,4 +23,11 @@ Juego de memorama en Three.js con tarjetas 3D, degradados, iluminación dinámic
 - `js/main.js` — inicialización de Three.js.
 - `js/game.js` — lógica del juego.
 - `js/graphics.js` — creación de luces, entorno y geometrías.
-# Updated
+
+## Publicación
+
+El proyecto se publica automáticamente con GitHub Pages usando el workflow de `.github/workflows/deploy.yml`.
+
+URL esperada del sitio:
+
+`https://israeldiazdev.github.io/Memorama/`
