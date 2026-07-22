@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Color Memory 3D</title>
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <div id="app">
+      <aside id="hud">
+        <h1>Color Memory 3D</h1>
+        <p>Encuentra los pares de tonos vibrantes y revela sus formas en 3D.</p>
+
+        <div class="stats">
+          <div class="stat-card">
+            <span>Puntuación</span>
+            <strong id="score">0</strong>
+          </div>
+          <div class="stat-card">
+            <span>Intentos</span>
+            <strong id="moves">0</strong>
+          </div>
+          <div class="stat-card">
+            <span>Pares</span>
+            <strong id="pairs">0 / 6</strong>
+          </div>
+        </div>
+
+        <div id="status">Selecciona una tarjeta para comenzar.</div>
+
+        <div class="controls">
+          <button id="restartButton">Reiniciar juego</button>
+        </div>
+
+        <div class="instructions">
+          <h2>Cómo jugar</h2>
+          <ul>
+            <li>Haz clic en dos tarjetas para revelar sus colores.</li>
+            <li>Encuentra los pares que compartan tonalidad.</li>
+            <li>Presiona R para reiniciar en cualquier momento.</li>
+          </ul>
+        </div>
+      </aside>
+
+      <main id="scene-container"></main>
+    </div>
+
+    <script type="module" src="./js/main.js"></script>
+  </body>
+</html>
